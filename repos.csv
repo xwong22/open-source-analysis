@@ -1,0 +1,53 @@
+owner,name,category,subcategory,notes
+vllm-project,vllm,inference,serving,High-throughput LLM serving with PagedAttention
+ggml-org,llama.cpp,inference,local,C++ LLM inference on consumer hardware
+ollama,ollama,inference,local,Easy local LLM runner (wraps llama.cpp)
+huggingface,text-generation-inference,inference,serving,HuggingFace production LLM serving
+NVIDIA,TensorRT-LLM,inference,serving,NVIDIA optimized LLM inference
+sgl-project,sglang,inference,serving,Fast structured generation + serving
+mlc-ai,mlc-llm,inference,local,Universal LLM deployment on any device
+mozilla-ai,llamafile,inference,local,Single-file LLM distribution
+bentoml,OpenLLM,inference,serving,Run any open LLM as API
+predibase,lorax,inference,serving,Multi-LoRA inference server
+xorbitsai,inference,inference,serving,Xinference distributed model serving
+exo-explore,exo,inference,local,Run LLM cluster on everyday devices
+EricLBuehler,mistral.rs,inference,local,Rust-based LLM inference
+InternLM,lmdeploy,inference,serving,LMDeploy from InternLM team
+NVIDIA,Megatron-LM,training,pretraining,NVIDIA large-scale training framework
+deepspeedai,DeepSpeed,training,pretraining,Microsoft distributed training + ZeRO
+hiyouga,LLaMA-Factory,training,finetuning,Unified fine-tuning of 100+ LLMs
+axolotl-ai-cloud,axolotl,training,finetuning,Flexible LLM fine-tuning
+unslothai,unsloth,training,finetuning,2x faster fine-tuning with 60% less memory
+pytorch,torchtune,training,finetuning,Official PyTorch fine-tuning library
+huggingface,trl,training,finetuning,HF Transformers Reinforcement Learning
+OptimalScale,LMFlow,training,finetuning,Extensible toolkit for finetuning LLMs
+huggingface,nanotron,training,pretraining,Minimalistic 3D parallelism training
+Lightning-AI,litgpt,training,finetuning,Pretrain + finetune LLMs on your data
+modelscope,ms-swift,training,finetuning,Qwen/multimodal fine-tuning framework
+EleutherAI,gpt-neox,training,pretraining,GPT-NeoX training framework
+CarperAI,trlx,training,rlhf,RLHF at scale (predecessor to trl)
+OpenRLHF,OpenRLHF,training,rlhf,Open-source RLHF framework
+LAION-AI,Open-Assistant,training,rlhf,Open-source ChatGPT alternative
+h2oai,h2o-llmstudio,training,finetuning,No-code LLM fine-tuning GUI
+langchain-ai,langchain,agents,framework,Most popular LLM application framework
+langchain-ai,langgraph,agents,framework,LangChain agent orchestration graph
+run-llama,llama_index,agents,framework,Data framework for LLM applications
+Significant-Gravitas,AutoGPT,agents,autonomous,First viral autonomous agent
+microsoft,autogen,agents,multi-agent,Microsoft multi-agent conversations
+crewAIInc,crewAI,agents,multi-agent,Multi-agent role-based orchestration
+geekan,MetaGPT,agents,multi-agent,Multi-agent software company simulation
+OpenBMB,ChatDev,agents,multi-agent,Communicative agents for software dev
+SilasMarvin,lsp-ai,agents,coding,Language server protocol for AI
+princeton-nlp,SWE-agent,agents,coding,Autonomous software engineering agent
+All-Hands-AI,OpenHands,agents,coding,Renamed from OpenDevin
+stanfordnlp,dspy,agents,framework,Programming (not prompting) LMs
+Mintplex-Labs,anything-llm,agents,application,All-in-one AI desktop app
+FlowiseAI,Flowise,agents,application,Drag-and-drop LLM flow builder
+n8n-io,n8n,agents,application,Workflow automation with AI
+langgenius,dify,agents,application,LLM app development platform
+mem0ai,mem0,agents,memory,Memory layer for AI agents
+phidatahq,phidata,agents,framework,Build multi-modal agents
+BerriAI,litellm,agents,gateway,LLM API proxy/gateway
+letta-ai,letta,agents,memory,Stateful LLM agents (formerly MemGPT)
+khoj-ai,khoj,agents,application,AI personal assistant
+infiniflow,ragflow,agents,rag,RAG engine with deep document understanding
