@@ -1,6 +1,6 @@
 # Sustainability of Open-Source AI Infrastructure
 
-Reproducibility package for the paper: *Sustainability of Open-Source AI Infrastructure: A Quantitative Analysis of LLM Inference, Training, and Agent Frameworks*.
+Reproducibility package for the OSS class project: *Sustainability of Open-Source AI Infrastructure: A Quantitative Analysis of LLM Inference, Training, and Agent Frameworks*.
 
 ## Overview
 
